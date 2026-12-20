@@ -1,5 +1,6 @@
 [component]
 name = "plugin-marketplace-site"
+description = "**This repository has been archived.**"
 id = "sigmaos-plugin-marketplace-site"
 kind = "component"
 license = "GPL-3.0-or-later"
