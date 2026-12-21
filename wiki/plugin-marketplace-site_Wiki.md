@@ -1,6 +1,6 @@
 # SigmaOS-plugin-marketplace-site Component Wiki
 
-SigmaOS SigmaOS-plugin-marketplace-site component
+**This repository has been archived.**
 
 ## Overview
 
