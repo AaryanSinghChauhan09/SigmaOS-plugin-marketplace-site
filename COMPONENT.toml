@@ -1,5 +1,5 @@
 [component]
-name = "plugin-marketplace-site"
+name = "SigmaOS-plugin-marketplace-site"
 description = "Archived: plugin marketplace component — superseded by SigmaOS-plugin-marketplace"
 id = "sigmaos-plugin-marketplace-site"
 kind = "component"
