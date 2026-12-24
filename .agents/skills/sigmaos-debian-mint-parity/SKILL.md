@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-plugin-marketplace-site (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-plugin-marketplace-site (sigmaos, Shell).
 ---
 
 # SigmaOS-plugin-marketplace-site — Debian & Linux Mint Parity Skill
