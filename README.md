@@ -1,6 +1,6 @@
 # SigmaOS-plugin-marketplace-site
 
-- **Description:** Archived: plugin marketplace component — superseded by SigmaOS-plugin-marketplace
+- **Description:** Archived: plugin marketplace site — superseded by SigmaOS-plugin-marketplace
 - **Kind:** component
 - **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
